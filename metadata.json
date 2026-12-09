@@ -1,0 +1,6 @@
+{
+  "name": "Robo Rumble Command Hub",
+  "description": "Internal operations portal for Robo Rumble Club with announcements, tasks & deadlines, events, resources, member approvals, 8 themes, and playful visual effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
